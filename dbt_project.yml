@@ -1,0 +1,19 @@
+name: 'dbt_snowflake_demo'
+version: '1.0'
+config-version: 2
+
+profile: 'snowflake_demo'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  dbt_snowflake_demo:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: analytics
+      +materialized: table
+

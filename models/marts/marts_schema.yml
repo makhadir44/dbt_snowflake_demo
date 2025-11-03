@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: fct_customer_revenue
+    description: "Total revenue per customer"
+    tests:
+      - not_null:
+          column_name: customer_id
+

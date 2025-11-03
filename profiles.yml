@@ -1,0 +1,14 @@
+snowflake_demo:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: your_account_id.region
+      user: your_username
+      password: your_password
+      role: ANALYST_ROLE
+      warehouse: ANALYTICS_WH
+      database: DEMO_DB
+      schema: DEV
+      threads: 4
+
